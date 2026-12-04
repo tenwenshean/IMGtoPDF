@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand">#1E5EFF</color>
+    <color name="brand_dark">#0B3CC1</color>
+    <color name="ok">#00C853</color>
+    <color name="warn">#FFAB00</color>
+    <color name="bad">#FF3D3D</color>
+    <color name="ink">#111418</color>
+    <color name="paper">#F5F7FB</color>
+</resources>
