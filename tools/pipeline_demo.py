@@ -210,10 +210,10 @@ def make_document():
     img = Image.new("RGB", (W, H), (250, 249, 245))
     d = ImageDraw.Draw(img)
     d.text((100, 110), "INVOICE  #2026-1142", font=font(54, True), fill=(20, 20, 30))
-    d.text((100, 190), "Northwind Supply Co.  ·  12 Harbour Road  ·  Penang", font=font(26), fill=(70, 70, 80))
+    d.text((100, 190), "Northwind Supply Co.  ·  12 Harbour Road  ·  Rivertown", font=font(26), fill=(70, 70, 80))
     d.rectangle((100, 250, W - 100, 254), fill=(30, 94, 255))
     body = [
-        "Bill to: Mirai Studio, Level 3, 88 Jalan Ampang, Kuala Lumpur",
+        "Bill to: Example Studio, 1 Sample Street, Springfield",
         "Date: 2 December 2026        Due: 16 December 2026",
         "",
         "Description                                 Qty      Unit       Amount",
