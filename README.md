@@ -2,6 +2,10 @@
 
 An ad-free Android document scanner. Point the camera at a page (or pick photos from your gallery) and get a clean, flat, **searchable PDF**: auto-cropped, unblurred, shadow-free and OCR'd, all on the device with no account, no cloud and no ads.
 
+### [⬇️ Download the APK (Google Drive)](https://drive.google.com/file/d/1zegGePZCDKKk9wN_R9ls12N-0vU72TZD/view?usp=sharing)
+
+Android 7.0 or newer. See [Install the app](docs/USER_GUIDE.md#1-install-the-app) for step-by-step instructions.
+
 ![Pipeline: phone photo → detected page → cleaned + unblurred → B&W](docs/images/pipeline-overview.jpg)
 
 ## Features
@@ -48,7 +52,7 @@ An ad-free Android document scanner. Point the camera at a page (or pick photos 
 
 ## Quick start
 
-1. **Get the APK.** Download `IMGtoPDF.apk` from the [Releases](https://github.com/tenwenshean/IMGtoPDF/releases) page, or [build it yourself](docs/BUILDING.md).
+1. **Get the APK.** [Download it from Google Drive](https://drive.google.com/file/d/1zegGePZCDKKk9wN_R9ls12N-0vU72TZD/view?usp=sharing), or [build it yourself](docs/BUILDING.md).
 2. **Install it.** Open the APK on your phone and allow *Install unknown apps* when Android asks.
 3. **Scan.** Tap **Scan**, aim at a page, wait for the green box and press the shutter.
 4. **Fix the crop,** pick a filter, then tap **Save**.

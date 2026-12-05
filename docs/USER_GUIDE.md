@@ -15,7 +15,8 @@ This guide walks through installing IMGtoPDF Scanner and turning paper into a cl
 
 ## 1. Install the app
 
-1. Get the APK: download `IMGtoPDF.apk` from the [Releases](https://github.com/tenwenshean/IMGtoPDF/releases) page, or [build it yourself](BUILDING.md).
+1. Get the APK: **[download it from Google Drive](https://drive.google.com/file/d/1zegGePZCDKKk9wN_R9ls12N-0vU72TZD/view?usp=sharing)** on your phone, or [build it yourself](BUILDING.md).
+   - Google Drive may warn that it can't scan the file for viruses because it's large. Tap **Download anyway**.
 2. Open the APK on your phone (from **Files** or **Downloads**).
 3. When Android asks, allow **Install unknown apps** for the app you opened it with, go back, and tap **Install**.
 4. If Play Protect warns you, tap **More details → Install anyway**. This is normal for apps not from the Play Store.
